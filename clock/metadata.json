@@ -1,0 +1,6 @@
+{
+  "name": "Clock",
+  "description": "A minimalist, premium dark mode clock application with high-precision timekeeping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

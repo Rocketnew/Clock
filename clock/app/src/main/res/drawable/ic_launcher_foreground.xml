@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clock Outer Dial -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Clock Core Pivot Center -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,54m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+    <!-- Hour Hand pointing to 10 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L44,44" />
+    <!-- Minute Hand pointing to 4 (approx 10:20 clock layout) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="1.5"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L68,54" />
+    <!-- Small Dial Ticks -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28h0.2v2h-0.2z M54,78h0.2v2h-0.2z M28,54h2v0.2h-2z M78,54h2v0.2h-2z" />
+</vector>
